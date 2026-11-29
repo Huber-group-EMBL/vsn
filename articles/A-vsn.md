@@ -43,9 +43,9 @@ object, e.g., for the purpose of quality assessment.
 
 Besides `ExpressionSet`s, there are also `justvsn` methods for
 `AffyBatch` objects from the
-*[affy](https://bioconductor.org/packages/3.23/affy)* package and
+*[affy](https://bioconductor.org/packages/3.24/affy)* package and
 `RGList` objects from the
-*[limma](https://bioconductor.org/packages/3.23/limma)* package. They
+*[limma](https://bioconductor.org/packages/3.24/limma)* package. They
 are described in this vignette.
 
 The so-called glog$`_2`$ (short for generalised logarithm) is a function
@@ -300,10 +300,10 @@ dots.
 
 ## Running VSN on Affymetrix genechip data
 
-The package *[affy](https://bioconductor.org/packages/3.23/affy)*
+The package *[affy](https://bioconductor.org/packages/3.24/affy)*
 provides excellent functionality for reading and processing Affymetrix
 genechip data, and you are encouraged to refer to the documentation of
-the package *[affy](https://bioconductor.org/packages/3.23/affy)* for
+the package *[affy](https://bioconductor.org/packages/3.24/affy)* for
 more information about data structures and methodology. % The
 preprocessing of Affymetrix genechip data involves the following steps:
 (i) background correction, (ii) between-array normalization, (iii)
@@ -356,7 +356,7 @@ discussion on the VSN shrinkage.
 
 There is a `justvsn` method for `RGList` objects. Usually, you will
 produce an `RGList` from your own data using the `read.maimages` from
-the *[limma](https://bioconductor.org/packages/3.23/limma)* package.
+the *[limma](https://bioconductor.org/packages/3.24/limma)* package.
 Here, for the sake of demonstration, we construct an `RGList` from
 `lymphoma`.
 
@@ -375,7 +375,7 @@ lymNCS = justvsn(lymRG)
 
 The `justvsn` method for `RGList` converts its argument into an
 `NChannelSet`, using a copy of the coercion method from Martin Morgan in
-the package *[convert](https://bioconductor.org/packages/3.23/convert)*.
+the package *[convert](https://bioconductor.org/packages/3.24/convert)*.
 It then passes this on to the `justvsn` method for `NChannelSet`. The
 return value is an `NChannelSet`, as shown below.
 
@@ -443,7 +443,7 @@ phenoData(lymNCS) = adf
 
 Now let us combine the red and green values from each array into the
 glog-ratio M and use the linear modeling tools from
-*[limma](https://bioconductor.org/packages/3.23/limma)* to find
+*[limma](https://bioconductor.org/packages/3.24/limma)* to find
 differentially expressed genes (note that it is often suboptimal to only
 consider M, and that taking into account absolute intensities as well
 can improve analyses).
@@ -1325,7 +1325,7 @@ differentially transcribed genes balance out.
 I acknowledge helpful comments and feedback from Anja von Heydebreck,
 Richard Bourgon, Martin Vingron, Ulrich Mansmann and Robert Gentleman.
 The active development of the
-*[vsn](https://bioconductor.org/packages/3.23/vsn)* package was from
+*[vsn](https://bioconductor.org/packages/3.24/vsn)* package was from
 2001 to 2003, and most of this document was written during that time
 (although the current layout is more recent).
 
@@ -1336,13 +1336,13 @@ The active development of the
 sessionInfo()
 ```
 
-    ## R version 4.6.1 (2026-06-24)
+    ## R version 4.6.2 (2026-10-29)
     ## Platform: x86_64-pc-linux-gnu
-    ## Running under: Ubuntu 24.04.5 LTS
+    ## Running under: Ubuntu 26.04.1 LTS
     ## 
     ## Matrix products: default
     ## BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-    ## LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+    ## LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
     ## 
     ## locale:
     ##  [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
@@ -1358,34 +1358,34 @@ sessionInfo()
     ## 
     ## other attached packages:
     ##  [1] limma_3.68.5        hgu95av2cdf_2.18.0  affydata_1.60.0    
-    ##  [4] affy_1.90.0         ggplot2_4.0.3       vsn_3.81.1         
+    ##  [4] affy_1.90.0         ggplot2_4.0.4       vsn_3.83.0         
     ##  [7] Biobase_2.72.0      BiocGenerics_0.58.1 generics_0.1.4     
     ## [10] BiocStyle_2.40.0   
     ## 
     ## loaded via a namespace (and not attached):
-    ##  [1] KEGGREST_1.52.2       gtable_0.3.6          xfun_0.61            
-    ##  [4] bslib_0.12.0          lattice_0.22-9        vctrs_0.7.3          
-    ##  [7] tools_4.6.1           stats4_4.6.1          tibble_3.3.1         
-    ## [10] AnnotationDbi_1.74.0  RSQLite_3.53.3        blob_1.3.0           
-    ## [13] pkgconfig_2.0.3       KernSmooth_2.23-26    RColorBrewer_1.1-3   
-    ## [16] S7_0.2.2              desc_1.4.3            S4Vectors_0.50.3     
-    ## [19] lifecycle_1.0.5       compiler_4.6.1        farver_2.1.2         
-    ## [22] textshaping_1.0.5     Biostrings_2.80.2     statmod_1.5.2        
+    ##  [1] KEGGREST_1.52.2       gtable_0.3.6          xfun_0.62            
+    ##  [4] bslib_0.12.0          lattice_0.23-1        vctrs_0.7.3          
+    ##  [7] tools_4.6.2           stats4_4.6.2          tibble_3.3.1         
+    ## [10] AnnotationDbi_1.74.0  RSQLite_3.54.1        blob_1.3.0           
+    ## [13] pkgconfig_2.0.3       KernSmooth_2.23-27    RColorBrewer_1.1-3   
+    ## [16] S7_1.0.0              desc_1.4.3            S4Vectors_0.50.3     
+    ## [19] lifecycle_1.0.5       compiler_4.6.2        farver_2.1.2         
+    ## [22] textshaping_1.1.0     Biostrings_2.80.2     statmod_1.5.2        
     ## [25] Seqinfo_1.2.0         codetools_0.2-20      htmltools_0.5.9      
-    ## [28] sass_0.4.10           yaml_2.3.12           preprocessCore_1.74.0
+    ## [28] sass_0.5.0            yaml_2.3.12           preprocessCore_1.74.0
     ## [31] crayon_1.5.3          hexbin_1.28.6         pillar_1.11.1        
     ## [34] pkgdown_2.2.1         jquerylib_0.1.4       cachem_1.1.0         
     ## [37] tidyselect_1.2.1      digest_0.6.39         dplyr_1.2.1          
     ## [40] bookdown_0.48         labeling_0.4.3        fastmap_1.2.0        
-    ## [43] grid_4.6.1            cli_3.6.6             magrittr_2.0.5       
+    ## [43] grid_4.6.2            cli_3.6.6             magrittr_2.0.5       
     ## [46] withr_3.0.3           scales_1.4.0          bit64_4.8.6          
     ## [49] XVector_0.52.0        rmarkdown_2.32        httr_1.4.9           
-    ## [52] affyio_1.82.0         bit_4.6.0             otel_0.2.0           
+    ## [52] affyio_1.82.0         bit_4.6.0             otel_0.3.0           
     ## [55] ragg_1.5.2            png_0.1-9             memoise_2.0.1        
     ## [58] evaluate_1.0.5        knitr_1.52            IRanges_2.46.0       
     ## [61] rlang_1.3.0           glue_1.8.1            DBI_1.3.0            
     ## [64] BiocManager_1.30.27   jsonlite_2.0.0        R6_2.6.1             
-    ## [67] systemfonts_1.3.2     fs_2.1.0
+    ## [67] systemfonts_1.3.4     fs_2.1.0
 
 ## References
 

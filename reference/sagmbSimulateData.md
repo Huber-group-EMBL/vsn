@@ -88,5 +88,5 @@ Wolfgang Huber
   ny  <- vsn2(sim$y, strata = sim$strata)
   res <- sagmbAssess(exprs(ny), sim)
   res
-#> [1] 0.04680428
+#> [1] 0.04696217
 ```

@@ -3,11 +3,11 @@
 ## Introduction
 
 This vignette contains the computations that underlie the numerical code
-of *[vsn](https://bioconductor.org/packages/3.23/vsn)*. If you are a new
+of *[vsn](https://bioconductor.org/packages/3.24/vsn)*. If you are a new
 user and looking for an introduction on how to **use**
-*[vsn](https://bioconductor.org/packages/3.23/vsn)*, please refer to the
+*[vsn](https://bioconductor.org/packages/3.24/vsn)*, please refer to the
 vignette **Robust calibration and variance stabilization with
-*[vsn](https://bioconductor.org/packages/3.23/vsn)***, which is provided
+*[vsn](https://bioconductor.org/packages/3.24/vsn)***, which is provided
 separately.
 
 ## Setup and Notation
@@ -104,7 +104,7 @@ a previous set of $`\mu`$arrays, i.,e. a set of reference arrays. See
 Section @ref(sec:prof) for the profile likelihood approach that is used
 if $`\mu_1,\ldots,\mu_n`$ and $`\sigma^2`$ are not known and need to be
 estimated from the same data. Versions $`\ge2.0`$ of the
-*[vsn](https://bioconductor.org/packages/3.23/vsn)* package implement
+*[vsn](https://bioconductor.org/packages/3.24/vsn)* package implement
 both of these approaches; in versions $`1.X`$ only the profile
 likelihood approach was implemented, and it was described in the initial
 publication (Huber et al. 2002).
