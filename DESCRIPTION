@@ -11,7 +11,6 @@ Authors@R: c(
     person("Deepayan", "Sarkar", role = c("ctb")),
     person("Gordon", "Smyth", role = c("ctb")),
     person("Federal Ministry of Research, Technology and Space of Germany, DHGP", role="fnd"))
-Maintainer: Wolfgang Huber <wolfgang.huber@embl.org>
 Depends: R (>= 4.0.0), methods, Biobase
 Imports: affy, limma, lattice, ggplot2
 Suggests: affydata, hgu95av2cdf, BiocStyle, knitr, rmarkdown, dplyr, testthat, hexbin
